@@ -1,9 +1,9 @@
 {
-    "version":  "1.0.1",
-    "versionCode":  10001,
+    "version":  "1.0.2",
+    "versionCode":  10002,
     "size":  57919,
-    "sha256":  "c01c9edd7f1e0a4130eeb423040063b8420353905d2e0994e29447668791ab80",
-    "url":  "https://github.com/venkateshTakumi/notebook-pro-releases/releases/download/v1.0.1/NoteBook-Pro-1.0.1.apk",
-    "notes":  "Initial NoteBook PRo Android release with in-app update checks, a refreshed notebook icon, and tablet layout improvements.",
+    "sha256":  "b0aa8a10ac3f98f9e5ddc7abe696d81f7c3fc88a4a7e3a1b9da24fbcdd0cefb9",
+    "url":  "https://github.com/venkateshTakumi/notebook-pro-releases/releases/download/v1.0.2/NoteBook-Pro-1.0.2.apk",
+    "notes":  "Improved Android update permission recovery.",
     "published":  "2026-12-19"
 }
